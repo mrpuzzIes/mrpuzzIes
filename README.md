@@ -1,9 +1,9 @@
+<div align="center"> 
+  <img width="200" height="200" alt="output-onlinepngtools (2)" src="https://github.com/user-attachments/assets/9bb26d0f-c825-4d7b-ac49-81fc59282f52" />
+
 
 <div align="center"> 
   <a href="https://secretary.atabook.org" target="_blank">ata</a>
-
-<div align="center">
- <img width="300" height="170" alt="vassago-helluva-boss" src="https://github.com/user-attachments/assets/d22a65f5-f862-466f-9f58-bf2fd185f06d" />
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
