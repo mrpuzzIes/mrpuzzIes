@@ -3,7 +3,7 @@
 
 
 <div align="center"> 
-  <a href="https://secretary.atabook.org" target="_blank">ata</a>
+  <a href="https://misterpuzzles.atabook.org" target="_blank">ata</a>
 
 <p align="center">
   <a href="https://github.com/kittinan/spotify-github-profile">
