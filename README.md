@@ -12,4 +12,4 @@
   </a>
 
 <div align="center"> 
-<a href="https://decomytree.net/t/5wZvpB" target="_blank">SIGN MY TREE</a>
+<a href="https://decomytree.net/t/5wZvpB" target="_blank">DECORATE MY TREE</a>
