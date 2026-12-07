@@ -3,7 +3,7 @@
 
 
 <div align="center"> 
-<a href="https://rentry.co/toomp" target="_blank">rentry</a> | <a href="https://misterpuzzles.atabook.org" target="_blank">ata</a>
+<a href="https://rentry.co/wpn" target="_blank">rentry</a> | <a href="https://misterpuzzles.atabook.org" target="_blank">ata</a>
 
   
 <p align="center">
