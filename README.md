@@ -6,7 +6,7 @@
 heavy cudcomf
 <div align="center">
       
-i'm 17 dont be weird pls #thanks
+puzzles synpath
   
   <div align="center">
     
